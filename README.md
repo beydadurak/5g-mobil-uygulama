@@ -1,17 +1,40 @@
-# _5g_proje
+# 5G Haberleşme Takip Uygulaması
 
-A new Flutter project.
+Bu proje, Flutter ve Dart kullanılarak geliştirilmiş bir mobil uygulamadır. 
+Uygulama, 5G haberleşme kapsamında cihazın bağlantı bilgilerini görüntülemeyi amaçlamaktadır.
 
-## Getting Started
+## Uygulama Özellikleri
 
-This project is a starting point for a Flutter application.
+- Operatör bilgisi görüntüleme
+- Bağlantı türü (Wi-Fi / Mobil veri)
+- Ağ nesli (4G / 5G vb.)
+- Sinyal kalitesi (platforma bağlı)
+- Cihazın anlık konum bilgisi
+- Son güncelleme zamanı
 
-A few resources to get you started if this is your first Flutter project:
+## Kullanılan Teknolojiler
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Geolocator
+- Connectivity Plus
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Geliştirme Ortamı
+
+- macOS işletim sistemi
+- Visual Studio Code
+- Android Emulator
+
+## Notlar
+
+- Bazı bilgiler (operatör, sinyal kalitesi) emülatörde tam olarak alınamayabilir.
+- Bu veriler gerçek cihazlarda daha doğru şekilde görüntülenmektedir.
+- Web platformunda bazı izinler desteklenmemektedir.
+
+## Çalıştırma
+
+Projeyi çalıştırmak için:
+
+```bash
+flutter pub get
+flutter run
